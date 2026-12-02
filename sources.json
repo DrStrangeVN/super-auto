@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "enginesDir": "skills/super-auto/engines",
+  "lockFile": "sources.lock.json",
+  "watchFile": "UPSTREAM-WATCH.md",
+  "engines": {
+    "anthropic-agents": {
+      "type": "git",
+      "repo": "https://github.com/anthropics/skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "skills/mcp-builder",
+        "skills/skill-creator",
+        "skills/webapp-testing",
+        "skills/claude-api"
+      ],
+      "copies": [{ "from": "skills", "to": "skills" }],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "n8n-skills": {
+      "type": "git",
+      "repo": "https://github.com/czlonkowski/n8n-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [{ "from": "skills", "to": "skills" }],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "n8n-as-code": {
+      "type": "git",
+      "repo": "https://github.com/EtienneLescot/n8n-as-code.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/n8n-architect"],
+      "copies": [{ "from": "skills/n8n-architect", "to": "." }],
+      "entrySkill": "SKILL.md"
+    },
+    "chrome-devtools": {
+      "type": "git",
+      "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["skills"],
+      "copies": [{ "from": "skills", "to": "skills" }],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "playwright-cli": {
+      "type": "git",
+      "repo": "https://github.com/microsoft/playwright-cli.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["skills/playwright-cli"],
+      "copies": [{ "from": "skills/playwright-cli", "to": "." }],
+      "entrySkill": "SKILL.md"
+    },
+    "agent-browser": {
+      "type": "git",
+      "repo": "https://github.com/vercel-labs/agent-browser.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["skills/agent-browser"],
+      "copies": [{ "from": "skills/agent-browser", "to": "." }],
+      "entrySkill": "SKILL.md"
+    },
+    "browser-use": {
+      "type": "git",
+      "repo": "https://github.com/browser-use/browser-use.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [{ "from": "skills", "to": "skills" }],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "cloudflare-agents": {
+      "type": "git",
+      "repo": "https://github.com/cloudflare/skills.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": [
+        "skills/agents-sdk",
+        "skills/sandbox-stable",
+        "skills/sandbox-next",
+        "skills/gateway-workers"
+      ],
+      "copies": [{ "from": "skills", "to": "skills" }],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "ecc-agent-ops": {
+      "type": "git",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "skills/agent-architecture-audit",
+        "skills/agent-eval",
+        "skills/agent-harness-construction",
+        "skills/agent-introspection-debugging"
+      ],
+      "copies": [{ "from": "skills", "to": "skills" }],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    }
+  },
+  "trackedRuntimes": {
+    "n8n": { "repo": "https://github.com/n8n-io/n8n.git", "branch": "master", "role": "Visual & code-driven workflow automation engine" },
+    "playwright": { "repo": "https://github.com/microsoft/playwright.git", "branch": "main", "role": "Cross-browser E2E testing & automation" },
+    "browser-use": { "repo": "https://github.com/browser-use/browser-use.git", "branch": "main", "role": "AI browser agent runtime" },
+    "mcp-ts-sdk": { "repo": "https://github.com/modelcontextprotocol/typescript-sdk.git", "branch": "main", "role": "Official TypeScript MCP SDK" },
+    "fastmcp": { "repo": "https://github.com/jlowin/fastmcp.git", "branch": "main", "role": "Fast Pythonic MCP server framework" },
+    "vercel-ai-sdk": { "repo": "https://github.com/vercel/ai.git", "branch": "main", "role": "AI SDK for tool-calling agents & streaming UI" },
+    "peekaboo": { "repo": "https://github.com/steipete/Peekaboo.git", "branch": "main", "role": "macOS screen capture & Accessibility UI automation CLI" },
+    "activepieces": { "repo": "https://github.com/activepieces/activepieces.git", "branch": "main", "role": "Open-source Zapier/Make automation alternative" },
+    "temporal": { "repo": "https://github.com/temporalio/temporal.git", "branch": "main", "role": "Durable execution workflow engine" },
+    "langgraph": { "repo": "https://github.com/langchain-ai/langgraph.git", "branch": "main", "role": "Stateful multi-actor agent graph orchestrator" }
+  }
+}

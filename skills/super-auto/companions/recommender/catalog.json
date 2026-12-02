@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "playbooks": {
+    "mcp-server-builder": { "name": "MCP Server & Skill Builder", "file": "companions/auto-playbooks/mcp-server-builder.md" },
+    "browser-playwright-devtools": { "name": "Browser, Playwright & Chrome DevTools", "file": "companions/auto-playbooks/browser-playwright-devtools.md" },
+    "n8n-workflow-bots": { "name": "n8n Workflows & Messaging Bots", "file": "companions/auto-playbooks/n8n-workflow-bots.md" },
+    "macos-peekaboo-local-auto": { "name": "macOS Peekaboo & launchd Daemons", "file": "companions/auto-playbooks/macos-peekaboo-local-auto.md" },
+    "ai-agent-eval-harness": { "name": "Cloudflare Agents, Sandboxes & Evals", "file": "companions/auto-playbooks/ai-agent-eval-harness.md" }
+  },
+  "archetypes": [
+    {
+      "id": "mcp-server-design",
+      "title": "Build MCP Servers & Custom Agent Skills",
+      "primaryPlaybook": "mcp-server-builder",
+      "keywords": ["mcp", "mcp server", "fastmcp", "skill-creator", "tao skill", "tool schema"],
+      "templateRefs": ["companions/auto-playbooks/mcp-server-builder.md"],
+      "engineRefs": ["engines/anthropic-agents/skills/mcp-builder/SKILL.md", "engines/anthropic-agents/skills/skill-creator/SKILL.md"],
+      "rules": ["Use typed schemas, clear descriptions & explicit actionable error outputs."]
+    },
+    {
+      "id": "playwright-browser-automation",
+      "title": "Playwright E2E, Agent Browser & Web Scraping/QA",
+      "primaryPlaybook": "browser-playwright-devtools",
+      "keywords": ["playwright", "browser", "trinh duyet", "e2e", "browser-use", "agent-browser", "webapp testing", "tu dong bam web"],
+      "templateRefs": ["companions/auto-playbooks/browser-playwright-devtools.md"],
+      "engineRefs": ["engines/playwright-cli/SKILL.md", "engines/agent-browser/SKILL.md", "engines/browser-use/skills/browser-use/SKILL.md"],
+      "rules": ["Wait for network/DOM selectors cleanly; never bypass CAPTCHAs."]
+    },
+    {
+      "id": "chrome-devtools-inspection",
+      "title": "Chrome DevTools Debugging, Memory Leaks, A11y & LCP",
+      "primaryPlaybook": "browser-playwright-devtools",
+      "keywords": ["devtools", "chrome devtools", "memory leak", "a11y", "cookie", "network", "inspect web"],
+      "templateRefs": ["companions/auto-playbooks/browser-playwright-devtools.md"],
+      "engineRefs": ["engines/chrome-devtools/skills/chrome-devtools/SKILL.md", "engines/chrome-devtools/skills/memory-leak-debugging/SKILL.md", "engines/chrome-devtools/skills/a11y-debugging/SKILL.md"],
+      "rules": ["Capture heap snapshots & network traces before proposing fixes."]
+    },
+    {
+      "id": "n8n-workflow-orchestration",
+      "title": "n8n Workflow Automation, Webhooks, Code Nodes & Bots",
+      "primaryPlaybook": "n8n-workflow-bots",
+      "keywords": ["n8n", "workflow", "webhook", "bot", "telegram", "zalo bot", "slack bot", "tu dong hoa", "cron"],
+      "templateRefs": ["companions/auto-playbooks/n8n-workflow-bots.md"],
+      "engineRefs": ["engines/n8n-skills/skills/n8n-workflow-patterns/SKILL.md", "engines/n8n-skills/skills/n8n-error-handling/SKILL.md", "engines/n8n-as-code/SKILL.md"],
+      "rules": ["Wire Error Trigger nodes and idempotency keys on every production webhook."]
+    },
+    {
+      "id": "macos-peekaboo-ui-control",
+      "title": "macOS Peekaboo UI Control, launchd & Desktop Macros",
+      "primaryPlaybook": "macos-peekaboo-local-auto",
+      "keywords": ["macos", "peekaboo", "launchd", "applescript", "tu dong may mac", "desktop automation", "chup man hinh"],
+      "templateRefs": ["companions/auto-playbooks/macos-peekaboo-local-auto.md", "companions/macos-local-control/SKILL.md"],
+      "engineRefs": ["engines/ecc-agent-ops/skills/agent-harness-construction/SKILL.md"],
+      "rules": ["Inspect live UI elements with peekaboo before issuing clicks."]
+    },
+    {
+      "id": "ai-agent-sdk-evals",
+      "title": "Cloudflare Agents SDK, Sandboxes, Evals & Harness Audit",
+      "primaryPlaybook": "ai-agent-eval-harness",
+      "keywords": ["agents sdk", "sandbox", "agent eval", "harness", "ai agent", "tao agent", "multi agent"],
+      "templateRefs": ["companions/auto-playbooks/ai-agent-eval-harness.md"],
+      "engineRefs": ["engines/cloudflare-agents/skills/agents-sdk/SKILL.md", "engines/ecc-agent-ops/skills/agent-eval/SKILL.md", "engines/anthropic-agents/skills/claude-api/SKILL.md"],
+      "rules": ["Run deterministic eval suites before and after tool/prompt updates."]
+    }
+  ]
+}
