@@ -21,7 +21,7 @@ ACC6="/Users/steven/Library/Application Support/SwitchAntigravity/profiles/acc-6
 
 BIN_DIR="$REAL_HOME/.local/bin"
 mkdir -p "$BIN_DIR"
-for cmd in recommend:node doctor:bash update:bash sync:node; do
+for cmd in recommend:node scaffold:node doctor:bash update:bash sync:node; do
   sub="${cmd%%:*}"; ext="mjs"; [ "$sub" = "doctor" ] || [ "$sub" = "update" ] && ext="sh"; runner="${cmd##*:}"
   cat > "$BIN_DIR/super-auto-$sub" <<EOF
 #!/usr/bin/env bash

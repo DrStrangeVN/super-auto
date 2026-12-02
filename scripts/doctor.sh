@@ -9,6 +9,7 @@ for p in "$REAL_HOME/.agents/skills/super-auto" "$REAL_HOME/.gemini/config/skill
 done
 node "$REPO_DIR/scripts/sync.mjs" --validate || ERRORS=$((ERRORS+1))
 node "$REPO_DIR/scripts/recommend.mjs" --self-test || ERRORS=$((ERRORS+1))
+node "$REPO_DIR/scripts/scaffold.mjs" --self-test || ERRORS=$((ERRORS+1))
 for c in node python3 uv git; do
   command -v "$c" >/dev/null 2>&1 && echo "[OK] $c ($(command -v "$c"))" || echo "[INFO] $c missing"
 done

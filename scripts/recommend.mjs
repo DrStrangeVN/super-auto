@@ -41,12 +41,18 @@ function runSelfTest(catalog) {
   for (const [id, p] of Object.entries(catalog.playbooks)) if (!fs.existsSync(path.join(SKILL_ROOT, p.file))) errs.push(`Missing ${id}`);
   for (const a of catalog.archetypes) for (const r of [...(a.templateRefs || []), ...(a.engineRefs || [])]) if (!fs.existsSync(path.join(SKILL_ROOT, r))) errs.push(`Missing ${r}`);
   const probes = [
-    { query: "tạo MCP server và viết SKILL.md mới", expect: "mcp-server-design" },
-    { query: "tự động bấm web với Playwright CLI và browser-use", expect: "playwright-browser-automation" },
+    { query: "build MCP server FastMCP tool schema", expect: "mcp-server-design" },
+    { query: "viết SKILL.md mới với skill-creator", expect: "skill-authoring-packaging" },
+    { query: "tự động bấm web với Playwright CLI và agent-browser", expect: "playwright-browser-automation" },
+    { query: "chạy browser-use autonomous QA web", expect: "browser-use-autonomous-qa" },
     { query: "debug memory leak và inspect Chrome DevTools", expect: "chrome-devtools-inspection" },
     { query: "làm workflow n8n webhook gửi thông báo bot Telegram", expect: "n8n-workflow-orchestration" },
-    { query: "tự động hóa macOS Peekaboo UI và launchd cron", expect: "macos-peekaboo-ui-control" },
-    { query: "build AI agent với Cloudflare Agents SDK và chạy agent eval", expect: "ai-agent-sdk-evals" },
+    { query: "cài n8n self host và viết n8n code node python", expect: "n8n-ai-agents-selfhost" },
+    { query: "tự động hóa macOS Peekaboo UI desktop automation", expect: "macos-peekaboo-ui-control" },
+    { query: "tạo launchd LaunchAgent plist chạy ngầm định kỳ trên Mac", expect: "scheduled-launchd-ops-bots" },
+    { query: "build Cloudflare Agents SDK và isolated Sandbox", expect: "cloudflare-agents-sandbox" },
+    { query: "chạy agent eval và debug agent harness multi agent", expect: "ai-agent-eval-harness" },
+    { query: "debug cookie và tối ưu LCP web testing", expect: "webapp-testing-automation" },
   ];
   for (const p of probes) {
     const out = recommend(catalog, p);

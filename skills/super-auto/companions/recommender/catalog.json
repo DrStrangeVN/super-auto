@@ -10,21 +10,39 @@
   "archetypes": [
     {
       "id": "mcp-server-design",
-      "title": "Build MCP Servers & Custom Agent Skills",
+      "title": "Build MCP Servers & Tool Contracts",
       "primaryPlaybook": "mcp-server-builder",
-      "keywords": ["mcp", "mcp server", "fastmcp", "skill-creator", "tao skill", "tool schema"],
+      "keywords": ["mcp", "mcp server", "fastmcp", "tool schema", "stdio mcp"],
       "templateRefs": ["companions/auto-playbooks/mcp-server-builder.md"],
-      "engineRefs": ["engines/anthropic-agents/skills/mcp-builder/SKILL.md", "engines/anthropic-agents/skills/skill-creator/SKILL.md"],
-      "rules": ["Use typed schemas, clear descriptions & explicit actionable error outputs."]
+      "engineRefs": ["engines/anthropic-agents/skills/mcp-builder/SKILL.md", "engines/anthropic-agents/skills/claude-api/SKILL.md"],
+      "rules": ["Return structured JSON + actionable errors from every MCP tool."]
+    },
+    {
+      "id": "skill-authoring-packaging",
+      "title": "Create & Benchmark Agent Skills (SKILL.md)",
+      "primaryPlaybook": "mcp-server-builder",
+      "keywords": ["skill-creator", "tao skill", "viet skill", "skill.md", "agent skill"],
+      "templateRefs": ["companions/auto-playbooks/mcp-server-builder.md"],
+      "engineRefs": ["engines/anthropic-agents/skills/skill-creator/SKILL.md", "engines/ecc-agent-ops/skills/agent-architecture-audit/SKILL.md"],
+      "rules": ["Keep entry SKILL.md concise (<=8KB) with clear trigger descriptions."]
     },
     {
       "id": "playwright-browser-automation",
-      "title": "Playwright E2E, Agent Browser & Web Scraping/QA",
+      "title": "Playwright CLI & Agent-Browser Web Automation",
       "primaryPlaybook": "browser-playwright-devtools",
-      "keywords": ["playwright", "browser", "trinh duyet", "e2e", "browser-use", "agent-browser", "webapp testing", "tu dong bam web"],
+      "keywords": ["playwright", "agent-browser", "e2e", "tu dong bam web", "browser automation"],
       "templateRefs": ["companions/auto-playbooks/browser-playwright-devtools.md"],
-      "engineRefs": ["engines/playwright-cli/SKILL.md", "engines/agent-browser/SKILL.md", "engines/browser-use/skills/browser-use/SKILL.md"],
-      "rules": ["Wait for network/DOM selectors cleanly; never bypass CAPTCHAs."]
+      "engineRefs": ["engines/playwright-cli/SKILL.md", "engines/agent-browser/SKILL.md"],
+      "rules": ["Use role/text locators; capture screenshots on failure."]
+    },
+    {
+      "id": "browser-use-autonomous-qa",
+      "title": "Autonomous Browser-Use Flows & Webapp Testing",
+      "primaryPlaybook": "browser-playwright-devtools",
+      "keywords": ["browser-use", "webapp testing", "autonomous browser", "remote browser", "qa web"],
+      "templateRefs": ["companions/auto-playbooks/browser-playwright-devtools.md"],
+      "engineRefs": ["engines/browser-use/skills/browser-use/SKILL.md", "engines/anthropic-agents/skills/webapp-testing/SKILL.md"],
+      "rules": ["Stop cleanly if login/CAPTCHA requires user intervention."]
     },
     {
       "id": "chrome-devtools-inspection",
@@ -33,34 +51,70 @@
       "keywords": ["devtools", "chrome devtools", "memory leak", "a11y", "cookie", "network", "inspect web"],
       "templateRefs": ["companions/auto-playbooks/browser-playwright-devtools.md"],
       "engineRefs": ["engines/chrome-devtools/skills/chrome-devtools/SKILL.md", "engines/chrome-devtools/skills/memory-leak-debugging/SKILL.md", "engines/chrome-devtools/skills/a11y-debugging/SKILL.md"],
-      "rules": ["Capture heap snapshots & network traces before proposing fixes."]
+      "rules": ["Inspect heap/LCP/network baselines before modifying code."]
     },
     {
       "id": "n8n-workflow-orchestration",
-      "title": "n8n Workflow Automation, Webhooks, Code Nodes & Bots",
+      "title": "n8n Workflow Automation, Webhooks & Messaging Bots",
       "primaryPlaybook": "n8n-workflow-bots",
-      "keywords": ["n8n", "workflow", "webhook", "bot", "telegram", "zalo bot", "slack bot", "tu dong hoa", "cron"],
+      "keywords": ["n8n", "workflow", "webhook", "bot", "telegram", "zalo bot", "slack bot"],
       "templateRefs": ["companions/auto-playbooks/n8n-workflow-bots.md"],
       "engineRefs": ["engines/n8n-skills/skills/n8n-workflow-patterns/SKILL.md", "engines/n8n-skills/skills/n8n-error-handling/SKILL.md", "engines/n8n-as-code/SKILL.md"],
-      "rules": ["Wire Error Trigger nodes and idempotency keys on every production webhook."]
+      "rules": ["Include Error Trigger branches & payload schema validation."]
+    },
+    {
+      "id": "n8n-ai-agents-selfhost",
+      "title": "n8n AI Agents, Code Nodes & Multi-Instance Self-Hosting",
+      "primaryPlaybook": "n8n-workflow-bots",
+      "keywords": ["n8n agent", "n8n self host", "n8n code node", "n8n python", "n8n expression"],
+      "templateRefs": ["companions/auto-playbooks/n8n-workflow-bots.md"],
+      "engineRefs": ["engines/n8n-skills/skills/n8n-agents/SKILL.md", "engines/n8n-skills/skills/n8n-code-javascript/SKILL.md", "engines/n8n-skills/skills/n8n-self-hosting/SKILL.md"],
+      "rules": ["Validate expressions & code nodes against n8n schema rules."]
     },
     {
       "id": "macos-peekaboo-ui-control",
-      "title": "macOS Peekaboo UI Control, launchd & Desktop Macros",
+      "title": "macOS Peekaboo UI Control & Desktop Macros",
       "primaryPlaybook": "macos-peekaboo-local-auto",
-      "keywords": ["macos", "peekaboo", "launchd", "applescript", "tu dong may mac", "desktop automation", "chup man hinh"],
+      "keywords": ["peekaboo", "applescript", "tu dong may mac", "desktop automation", "chup man hinh app"],
       "templateRefs": ["companions/auto-playbooks/macos-peekaboo-local-auto.md", "companions/macos-local-control/SKILL.md"],
       "engineRefs": ["engines/ecc-agent-ops/skills/agent-harness-construction/SKILL.md"],
-      "rules": ["Inspect live UI elements with peekaboo before issuing clicks."]
+      "rules": ["Capture window tree first before clicking coordinates."]
     },
     {
-      "id": "ai-agent-sdk-evals",
-      "title": "Cloudflare Agents SDK, Sandboxes, Evals & Harness Audit",
+      "id": "scheduled-launchd-ops-bots",
+      "title": "macOS launchd Scheduled Daemons & Background Jobs",
+      "primaryPlaybook": "macos-peekaboo-local-auto",
+      "keywords": ["launchd", "launchagent", "plist", "cron mac", "chay ngam dinh ky", "schedule bot"],
+      "templateRefs": ["companions/auto-playbooks/macos-peekaboo-local-auto.md", "companions/macos-local-control/SKILL.md"],
+      "engineRefs": ["engines/n8n-skills/skills/n8n-error-handling/SKILL.md"],
+      "rules": ["Validate every plist with plutil -lint and log to ~/Library/Logs/."]
+    },
+    {
+      "id": "cloudflare-agents-sandbox",
+      "title": "Cloudflare Agents SDK, Durable Sandboxes & Gateway Workers",
       "primaryPlaybook": "ai-agent-eval-harness",
-      "keywords": ["agents sdk", "sandbox", "agent eval", "harness", "ai agent", "tao agent", "multi agent"],
+      "keywords": ["cloudflare agents", "agents sdk", "sandbox", "gateway worker", "durable agent"],
       "templateRefs": ["companions/auto-playbooks/ai-agent-eval-harness.md"],
-      "engineRefs": ["engines/cloudflare-agents/skills/agents-sdk/SKILL.md", "engines/ecc-agent-ops/skills/agent-eval/SKILL.md", "engines/anthropic-agents/skills/claude-api/SKILL.md"],
-      "rules": ["Run deterministic eval suites before and after tool/prompt updates."]
+      "engineRefs": ["engines/cloudflare-agents/skills/agents-sdk/SKILL.md", "engines/cloudflare-agents/skills/sandbox-stable/SKILL.md"],
+      "rules": ["Run untrusted execution strictly inside isolated Sandboxes."]
+    },
+    {
+      "id": "ai-agent-eval-harness",
+      "title": "Agent Architecture Audit, Evals & Introspection Debugging",
+      "primaryPlaybook": "ai-agent-eval-harness",
+      "keywords": ["agent eval", "harness", "ai agent", "tao agent", "multi agent", "introspection"],
+      "templateRefs": ["companions/auto-playbooks/ai-agent-eval-harness.md"],
+      "engineRefs": ["engines/ecc-agent-ops/skills/agent-eval/SKILL.md", "engines/ecc-agent-ops/skills/agent-introspection-debugging/SKILL.md", "engines/ecc-agent-ops/skills/agent-architecture-audit/SKILL.md"],
+      "rules": ["Track eval pass rates across regression cases before deploying agent changes."]
+    },
+    {
+      "id": "webapp-testing-automation",
+      "title": "Cookie Debugging & Full-Stack Web Testing Pipelines",
+      "primaryPlaybook": "browser-playwright-devtools",
+      "keywords": ["cookie debug", "lcp", "web testing", "browser qa", "network trace"],
+      "templateRefs": ["companions/auto-playbooks/browser-playwright-devtools.md"],
+      "engineRefs": ["engines/chrome-devtools/skills/cookie-debugging/SKILL.md", "engines/chrome-devtools/skills/debug-optimize-lcp/SKILL.md"],
+      "rules": ["Assert zero console/5xx errors across happy & error paths."]
     }
   ]
 }
