@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:59:14.818Z",
+  "updatedAt": "2026-12-06T17:37:44.597Z",
   "engines": {
     "agent-browser": {
       "type": "git",
@@ -98,7 +98,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "Open-source Zapier/Make automation alternative",
-      "sha": "81d83c7d7fa7967c34b6a05aa0742073118b5b3e"
+      "sha": "a046642428b48e5ae577245304664b27a9c4793d"
     },
     "browser-use": {
       "repo": "https://github.com/browser-use/browser-use.git",
@@ -116,7 +116,7 @@
       "repo": "https://github.com/langchain-ai/langgraph.git",
       "branch": "main",
       "role": "Stateful multi-actor agent graph orchestrator",
-      "sha": "1947e3b58703d9a1f62db6a29af3376c44ad0c25"
+      "sha": "c3c96aea56269a2f1c4cc546b5b25547dd27bfaa"
     },
     "mcp-ts-sdk": {
       "repo": "https://github.com/modelcontextprotocol/typescript-sdk.git",
