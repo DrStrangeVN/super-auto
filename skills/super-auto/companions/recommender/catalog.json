@@ -75,7 +75,7 @@
       "id": "macos-peekaboo-ui-control",
       "title": "macOS Peekaboo UI Control & Desktop Macros",
       "primaryPlaybook": "macos-peekaboo-local-auto",
-      "keywords": ["peekaboo", "applescript", "tu dong may mac", "desktop automation", "chup man hinh app"],
+      "keywords": ["peekaboo", "applescript", "tu dong may mac", "desktop automation", "chup man hinh app", "nang cap", "upgrade", "t-app", "t-mix", "live verify"],
       "templateRefs": ["companions/auto-playbooks/macos-peekaboo-local-auto.md", "companions/macos-local-control/SKILL.md"],
       "engineRefs": ["engines/ecc-agent-ops/skills/agent-harness-construction/SKILL.md"],
       "rules": ["Capture window tree first before clicking coordinates."]
