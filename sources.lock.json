@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T17:37:44.597Z",
+  "updatedAt": "2026-12-07T01:33:14.356Z",
   "engines": {
     "agent-browser": {
       "type": "git",
@@ -98,7 +98,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "Open-source Zapier/Make automation alternative",
-      "sha": "a046642428b48e5ae577245304664b27a9c4793d"
+      "sha": "10528d3f76155da5449692507530f7068f584556"
     },
     "browser-use": {
       "repo": "https://github.com/browser-use/browser-use.git",
@@ -116,7 +116,7 @@
       "repo": "https://github.com/langchain-ai/langgraph.git",
       "branch": "main",
       "role": "Stateful multi-actor agent graph orchestrator",
-      "sha": "c3c96aea56269a2f1c4cc546b5b25547dd27bfaa"
+      "sha": "c56ad515dfc1d8ebf228aad243cb7c150ada7330"
     },
     "mcp-ts-sdk": {
       "repo": "https://github.com/modelcontextprotocol/typescript-sdk.git",
@@ -128,7 +128,7 @@
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Visual & code-driven workflow automation engine",
-      "sha": "a6dfac0049baf88b8835ea2a9fa961eb3fcb49aa"
+      "sha": "7d19caa815144a9d7eed592883af69095ffc4c32"
     },
     "peekaboo": {
       "repo": "https://github.com/steipete/Peekaboo.git",
