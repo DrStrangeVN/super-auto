@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T22:26:20.902Z",
+  "updatedAt": "2026-12-08T01:33:14.529Z",
   "engines": {
     "agent-browser": {
       "type": "git",
@@ -110,7 +110,7 @@
       "repo": "https://github.com/jlowin/fastmcp.git",
       "branch": "main",
       "role": "Fast Pythonic MCP server framework",
-      "sha": "738b450a67f6fb019c883d7b789d850b58fd9edc"
+      "sha": "65ca40a78ddfd72a28e9cd4f96806b9872661f7f"
     },
     "langgraph": {
       "repo": "https://github.com/langchain-ai/langgraph.git",
@@ -128,19 +128,19 @@
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Visual & code-driven workflow automation engine",
-      "sha": "317af5e30e32326f317ae58022e70a0fea4dda97"
+      "sha": "75883c633778f30f3426d80d27bda6e73724ff73"
     },
     "peekaboo": {
       "repo": "https://github.com/steipete/Peekaboo.git",
       "branch": "main",
       "role": "macOS screen capture & Accessibility UI automation CLI",
-      "sha": "cb7bc0158df47ad53f0d2e3fabbf1aa8526ca574"
+      "sha": "965f29a646d8c332bb7191a834d10a7707517d4f"
     },
     "playwright": {
       "repo": "https://github.com/microsoft/playwright.git",
       "branch": "main",
       "role": "Cross-browser E2E testing & automation",
-      "sha": "092036cf0c6d9b9d5c4edd65dc32a2665dad9dfc"
+      "sha": "bd2df4282e5f81383c9333fe0f284e48698a6c95"
     },
     "temporal": {
       "repo": "https://github.com/temporalio/temporal.git",
@@ -152,7 +152,7 @@
       "repo": "https://github.com/vercel/ai.git",
       "branch": "main",
       "role": "AI SDK for tool-calling agents & streaming UI",
-      "sha": "8f381816e312c0550bf5dd544693c2661ebd449f"
+      "sha": "23125e75df19df96b34951f52093706a16fcdf47"
     }
   }
 }
