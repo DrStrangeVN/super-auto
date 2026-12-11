@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T01:33:17.773Z",
+  "updatedAt": "2026-12-11T02:17:37.775Z",
   "engines": {
     "agent-browser": {
       "type": "git",
@@ -140,13 +140,13 @@
       "repo": "https://github.com/microsoft/playwright.git",
       "branch": "main",
       "role": "Cross-browser E2E testing & automation",
-      "sha": "990fe8abb7e95a2c324b14940c631e92c77fb340"
+      "sha": "38e4388dba59ddd255f3394efd8b09b599795f6a"
     },
     "temporal": {
       "repo": "https://github.com/temporalio/temporal.git",
       "branch": "main",
       "role": "Durable execution workflow engine",
-      "sha": "0738d5ea50c9cfdf4b645f605827020ee974822c"
+      "sha": "16fab0b0b03fe213cb1aa4a107643c52a52395e4"
     },
     "vercel-ai-sdk": {
       "repo": "https://github.com/vercel/ai.git",
