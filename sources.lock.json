@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T00:50:56.128Z",
+  "updatedAt": "2026-12-14T00:28:06.993Z",
   "engines": {
     "agent-browser": {
       "type": "git",
@@ -98,7 +98,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "Open-source Zapier/Make automation alternative",
-      "sha": "33e195969a6b7176762880d9706a4a51d302a4d0"
+      "sha": "dc9d3ac92621d5f13d6388a5e2ede7d976af1366"
     },
     "browser-use": {
       "repo": "https://github.com/browser-use/browser-use.git",
@@ -110,13 +110,13 @@
       "repo": "https://github.com/jlowin/fastmcp.git",
       "branch": "main",
       "role": "Fast Pythonic MCP server framework",
-      "sha": "dbb5f4cfc5ed582a7290acd945b44f776f4900ce"
+      "sha": "bfec79100f4ffd5b2389a5136615ea1a377d3034"
     },
     "langgraph": {
       "repo": "https://github.com/langchain-ai/langgraph.git",
       "branch": "main",
       "role": "Stateful multi-actor agent graph orchestrator",
-      "sha": "288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db"
+      "sha": "5bb7f06ed48dbf032e1d072de27cbcf4f2c6d5a1"
     },
     "mcp-ts-sdk": {
       "repo": "https://github.com/modelcontextprotocol/typescript-sdk.git",
@@ -128,13 +128,13 @@
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Visual & code-driven workflow automation engine",
-      "sha": "306b2f2e34db7363bac9cd46dbd5599dddd9a949"
+      "sha": "020805a7a2f0be81b3bfc00e69d2e8cb5a384d17"
     },
     "peekaboo": {
       "repo": "https://github.com/steipete/Peekaboo.git",
       "branch": "main",
       "role": "macOS screen capture & Accessibility UI automation CLI",
-      "sha": "fb138ebb952571334be2b5ba451d1e3b36ad5d51"
+      "sha": "67080734f7e5b18527092e284fcdb2f8b013c0dd"
     },
     "playwright": {
       "repo": "https://github.com/microsoft/playwright.git",
@@ -146,7 +146,7 @@
       "repo": "https://github.com/temporalio/temporal.git",
       "branch": "main",
       "role": "Durable execution workflow engine",
-      "sha": "a55758331857c781a15af304295fab0798b29fba"
+      "sha": "72adb7bac2239f71f6b6cbd3db6fbecdd6ca6bb9"
     },
     "vercel-ai-sdk": {
       "repo": "https://github.com/vercel/ai.git",
