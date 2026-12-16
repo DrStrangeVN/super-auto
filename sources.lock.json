@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T06:02:46.929Z",
+  "updatedAt": "2026-12-16T04:03:49.796Z",
   "engines": {
     "agent-browser": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "111def7863257b7a41e67f84f6a59dbb005f639a",
-      "commitDate": "2026-12-14T02:00:16-08:00",
+      "sha": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "commitDate": "2026-12-15T09:58:05-08:00",
       "fileCount": 19
     },
     "cloudflare-agents": {
@@ -48,8 +48,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "26a7b484ceb2a820a38febe110d190e8cefc7913",
-      "commitDate": "2026-12-14T13:20:07Z",
+      "sha": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96",
+      "commitDate": "2026-12-15T11:51:04Z",
       "fileCount": 30
     },
     "ecc-agent-ops": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2af361e43557e4abb3e0aa7b5eb13bce25a44371",
-      "commitDate": "2026-12-15T00:57:20-05:00",
+      "sha": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "commitDate": "2026-12-15T15:34:03-05:00",
       "fileCount": 5
     },
     "n8n-as-code": {
@@ -98,7 +98,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "Open-source Zapier/Make automation alternative",
-      "sha": "d72cd7c73b2a2fc6bfb3bc8f339f57190e68290c"
+      "sha": "5b08bbfdfc383e94c8462c5ee7d5d331a2e9d3f1"
     },
     "browser-use": {
       "repo": "https://github.com/browser-use/browser-use.git",
@@ -110,25 +110,25 @@
       "repo": "https://github.com/jlowin/fastmcp.git",
       "branch": "main",
       "role": "Fast Pythonic MCP server framework",
-      "sha": "4e67899a96087bbc071e2def12f97ade15fe7ede"
+      "sha": "8d15b872add93fae53df97e6407d602b34a32e55"
     },
     "langgraph": {
       "repo": "https://github.com/langchain-ai/langgraph.git",
       "branch": "main",
       "role": "Stateful multi-actor agent graph orchestrator",
-      "sha": "c129de8fb64a6020ee5b52fd30d308a433089e1e"
+      "sha": "e9711e6a0177877dde3ba2dfa08dbba69f678a7e"
     },
     "mcp-ts-sdk": {
       "repo": "https://github.com/modelcontextprotocol/typescript-sdk.git",
       "branch": "main",
       "role": "Official TypeScript MCP SDK",
-      "sha": "afbf9de8303246c7af7a60fa5baa5c85fe6e20db"
+      "sha": "abf757e9914778291a167837c919cee97a7db75b"
     },
     "n8n": {
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Visual & code-driven workflow automation engine",
-      "sha": "1dd2835935b2a0488ad78ee2d4e2bfb34994774c"
+      "sha": "7240fb586f1a310d49455466bbd8614b7a487be5"
     },
     "peekaboo": {
       "repo": "https://github.com/steipete/Peekaboo.git",
@@ -140,19 +140,19 @@
       "repo": "https://github.com/microsoft/playwright.git",
       "branch": "main",
       "role": "Cross-browser E2E testing & automation",
-      "sha": "126d29c8ea93cd0771269d326f54238ba9858e87"
+      "sha": "bc164873ac80976fdef1f27fa9ca05a376ab712b"
     },
     "temporal": {
       "repo": "https://github.com/temporalio/temporal.git",
       "branch": "main",
       "role": "Durable execution workflow engine",
-      "sha": "8375b9140584cf8c3d4fe6381f446cab89f7c2ba"
+      "sha": "d79f955886cd59b4dd5591698141fff3e60eaff6"
     },
     "vercel-ai-sdk": {
       "repo": "https://github.com/vercel/ai.git",
       "branch": "main",
       "role": "AI SDK for tool-calling agents & streaming UI",
-      "sha": "a3cec8f379e8f74ef80a609957276250027aad11"
+      "sha": "1a4307aa46a2ac8161fa71c3d337525d6fa2d3c4"
     }
   }
 }
