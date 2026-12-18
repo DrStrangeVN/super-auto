@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T15:35:34.579Z",
+  "updatedAt": "2026-12-18T15:34:34.414Z",
   "engines": {
     "agent-browser": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "879d395ebe80cb7f81d4725341d76e478bbc7844",
-      "commitDate": "2026-12-17T01:48:23-05:00",
+      "sha": "ed013c7919d514160a27a821e76874c12e7177ad",
+      "commitDate": "2026-12-17T23:20:43-05:00",
       "fileCount": 1
     },
     "anthropic-agents": {
@@ -38,8 +38,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "9d8807965bf75af31355836283684672de97c3c8",
-      "commitDate": "2026-12-17T07:06:54-08:00",
+      "sha": "a14ac44b81cbfbdd98be13913bcfa86859a15a2c",
+      "commitDate": "2026-12-18T05:00:49-08:00",
       "fileCount": 19
     },
     "cloudflare-agents": {
@@ -48,8 +48,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "7d75cd65aafa46b251bbf1eb1ec935a6fd924660",
-      "commitDate": "2026-12-17T11:39:03-03:00",
+      "sha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "commitDate": "2026-12-17T15:34:57-03:00",
       "fileCount": 30
     },
     "ecc-agent-ops": {
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "212717e508c9a0f30032cda16d192cc5c3fa976b",
-      "commitDate": "2026-12-17T04:53:14-05:00",
+      "sha": "a095931c42bdf756886d29aac4e7a6de9de8c281",
+      "commitDate": "2026-12-18T10:33:57-05:00",
       "fileCount": 5
     },
     "n8n-as-code": {
@@ -88,8 +88,8 @@
       "license": "Apache-2.0",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "d959ce0253a77c2d3762a7d723991c27b42911b4",
-      "commitDate": "2026-12-14T16:16:17-08:00",
+      "sha": "d699ce8a1bab86b75e25caf3c465b821b1ca24a1",
+      "commitDate": "2026-12-17T15:22:43-08:00",
       "fileCount": 11
     }
   },
@@ -98,7 +98,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "Open-source Zapier/Make automation alternative",
-      "sha": "848823f8bc10009d99e0811071cf3ceeea70933c"
+      "sha": "23c51487b901c3dd38b9945c70043a1c2cf4ae47"
     },
     "browser-use": {
       "repo": "https://github.com/browser-use/browser-use.git",
@@ -110,7 +110,7 @@
       "repo": "https://github.com/jlowin/fastmcp.git",
       "branch": "main",
       "role": "Fast Pythonic MCP server framework",
-      "sha": "e14bf412da5aae1f00bb28e8eba4558e450d6d67"
+      "sha": "bf2308919e54dd01584e7a011d54431bd323dea7"
     },
     "langgraph": {
       "repo": "https://github.com/langchain-ai/langgraph.git",
@@ -122,13 +122,13 @@
       "repo": "https://github.com/modelcontextprotocol/typescript-sdk.git",
       "branch": "main",
       "role": "Official TypeScript MCP SDK",
-      "sha": "21e8f08346c3bd9e51d85a30ff823f16cea054f8"
+      "sha": "fae78de4b96fac9a5999e8dbbaf089750e60461f"
     },
     "n8n": {
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Visual & code-driven workflow automation engine",
-      "sha": "1a2866d9ce4fa0c099233927b4c779666ff592ea"
+      "sha": "762a5862677327d63f2ab4a545a0ed81992548b7"
     },
     "peekaboo": {
       "repo": "https://github.com/steipete/Peekaboo.git",
@@ -140,19 +140,19 @@
       "repo": "https://github.com/microsoft/playwright.git",
       "branch": "main",
       "role": "Cross-browser E2E testing & automation",
-      "sha": "d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0"
+      "sha": "41a99d723a042d28b14f413bf5c13fea2d487f71"
     },
     "temporal": {
       "repo": "https://github.com/temporalio/temporal.git",
       "branch": "main",
       "role": "Durable execution workflow engine",
-      "sha": "721a37b4105aad42b360d789cb44ac9289a1666f"
+      "sha": "e9dfffd609ade0c12c8131d059e665e3edd53447"
     },
     "vercel-ai-sdk": {
       "repo": "https://github.com/vercel/ai.git",
       "branch": "main",
       "role": "AI SDK for tool-calling agents & streaming UI",
-      "sha": "478ce7f153a529dd656a92d732ae43407502bcef"
+      "sha": "79d95b1053bb2bead60a96c13a6d04ad849f217d"
     }
   }
 }
