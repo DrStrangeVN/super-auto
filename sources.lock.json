@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T06:58:44.289Z",
+  "updatedAt": "2026-12-22T16:27:59.663Z",
   "engines": {
     "agent-browser": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "db3c3b2d1782632410a174621f7a3b146d3ce263",
-      "commitDate": "2026-12-21T04:59:06-08:00",
+      "sha": "4b0b9ebe621153e0ef7269ad2d8445d8133c467f",
+      "commitDate": "2026-12-22T07:19:07-08:00",
       "fileCount": 19
     },
     "cli-anything": {
@@ -68,8 +68,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
-      "commitDate": "2026-12-21T12:24:16-05:00",
+      "sha": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
+      "commitDate": "2026-12-22T06:17:20-05:00",
       "fileCount": 5
     },
     "n8n-as-code": {
@@ -108,7 +108,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "Open-source Zapier/Make automation alternative",
-      "sha": "c2a3d38e941483bbf8c26681023165d977f9ca06"
+      "sha": "03c4efeec3e42540ea1359242202880829e73917"
     },
     "browser-use": {
       "repo": "https://github.com/browser-use/browser-use.git",
@@ -120,7 +120,7 @@
       "repo": "https://github.com/jlowin/fastmcp.git",
       "branch": "main",
       "role": "Fast Pythonic MCP server framework",
-      "sha": "17de0cc856df6ef4434c3d1aeec07548df193525"
+      "sha": "4e46aefc1958159edf61e24ed1300e9c821552d8"
     },
     "langgraph": {
       "repo": "https://github.com/langchain-ai/langgraph.git",
@@ -138,19 +138,19 @@
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Visual & code-driven workflow automation engine",
-      "sha": "06f42f604412194d62c30789fa34f2bf9ebbb769"
+      "sha": "399b0cab60bb58560032e64be4f7b54dddcd873e"
     },
     "peekaboo": {
       "repo": "https://github.com/steipete/Peekaboo.git",
       "branch": "main",
       "role": "macOS screen capture & Accessibility UI automation CLI",
-      "sha": "c14b9017cbf274048f3b3a9449416d538a6f651a"
+      "sha": "c8a1a8ef029b0e7a9ed108a25962072d619569ff"
     },
     "playwright": {
       "repo": "https://github.com/microsoft/playwright.git",
       "branch": "main",
       "role": "Cross-browser E2E testing & automation",
-      "sha": "c975143034281879780bca657414b1babcdb8468"
+      "sha": "3e38e4b306c5b944b6efe854ab6c9c9a2f94b52a"
     },
     "temporal": {
       "repo": "https://github.com/temporalio/temporal.git",
@@ -162,7 +162,7 @@
       "repo": "https://github.com/vercel/ai.git",
       "branch": "main",
       "role": "AI SDK for tool-calling agents & streaming UI",
-      "sha": "382a415a50546d406089df7392668d04043f327d"
+      "sha": "da6ece47b4672c9fa09af672c745a66092b9042f"
     }
   }
 }
