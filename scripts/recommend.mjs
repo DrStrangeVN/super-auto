@@ -53,6 +53,7 @@ function runSelfTest(catalog) {
     { query: "build Cloudflare Agents SDK và isolated Sandbox", expect: "cloudflare-agents-sandbox" },
     { query: "chạy agent eval và debug agent harness multi agent", expect: "ai-agent-eval-harness" },
     { query: "debug cookie và tối ưu LCP web testing", expect: "webapp-testing-automation" },
+    { query: "dùng CLI-Anything biến app GUI thành agent-native CLI harness", expect: "cli-anything-harness" },
   ];
   for (const p of probes) {
     const out = recommend(catalog, p);

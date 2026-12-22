@@ -105,6 +105,27 @@
       "copies": [{ "from": "skills", "to": "skills" }],
       "generateIndex": true,
       "entrySkill": "INDEX.md"
+    },
+    "cli-anything": {
+      "type": "git",
+      "repo": "https://github.com/HKUDS/CLI-Anything.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": [
+        "cli-anything-plugin",
+        "cli-hub-meta-skill",
+        "cli-hub-matrix",
+        "codex-skill"
+      ],
+      "excludeDirs": [".git", ".github", "tests"],
+      "copies": [
+        { "from": "cli-anything-plugin", "to": "cli-anything-plugin" },
+        { "from": "cli-hub-meta-skill", "to": "cli-hub-meta-skill" },
+        { "from": "cli-hub-matrix", "to": "cli-hub-matrix" },
+        { "from": "codex-skill", "to": "codex-skill" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
     }
   },
   "trackedRuntimes": {

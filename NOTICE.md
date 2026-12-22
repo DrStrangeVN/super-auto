@@ -11,3 +11,4 @@
 | `browser-use` | https://github.com/browser-use/browser-use | MIT |
 | `cloudflare-agents` | https://github.com/cloudflare/skills | Apache-2.0 |
 | `ecc-agent-ops` | https://github.com/affaan-m/ECC | MIT |
+| `cli-anything` | https://github.com/HKUDS/CLI-Anything | Apache-2.0 |

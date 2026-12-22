@@ -115,6 +115,19 @@
       "templateRefs": ["companions/auto-playbooks/browser-playwright-devtools.md"],
       "engineRefs": ["engines/chrome-devtools/skills/cookie-debugging/SKILL.md", "engines/chrome-devtools/skills/debug-optimize-lcp/SKILL.md"],
       "rules": ["Assert zero console/5xx errors across happy & error paths."]
+    },
+    {
+      "id": "cli-anything-harness",
+      "title": "Wrap GUI Apps into Agent-Native CLIs (CLI-Anything)",
+      "primaryPlaybook": "mcp-server-builder",
+      "keywords": ["cli-anything", "agent-native cli", "gui to cli", "wrap gui", "cli harness", "bien app thanh cli", "cli-hub"],
+      "templateRefs": ["companions/auto-playbooks/mcp-server-builder.md"],
+      "engineRefs": [
+        "engines/cli-anything/cli-hub-meta-skill/SKILL.md",
+        "engines/cli-anything/codex-skill/SKILL.md",
+        "engines/cli-anything/INDEX.md"
+      ],
+      "rules": ["Wrap GUI apps into deterministic JSON-output CLIs instead of fragile coordinate clicking."]
     }
   ]
 }
