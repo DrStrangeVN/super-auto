@@ -7,7 +7,7 @@ Read **only** the specific `SKILL.md` needed for the current task.
 | Skill | Entry | Purpose |
 |---|---|---|
 | `browser-use` | [skills/browser-use/SKILL.md](skills/browser-use/SKILL.md) | Direct browser control via CDP for web interaction: automation, scraping, testing, screenshots, and site/app work. Also covers hosted cloud browsers for AI agents: the browser-use Python library (Browser()), Playwright,  |
-| `cloud` | [skills/cloud/SKILL.md](skills/cloud/SKILL.md) | Documentation reference for using Browser Use Cloud — the hosted API and SDK for browser automation. Use this skill whenever the user needs help with the Cloud REST API (v2, v3, or v4), browser-use-sdk (Python or TypeScr |
+| `cloud` | [skills/cloud/SKILL.md](skills/cloud/SKILL.md) | Build on Browser Use Cloud, the hosted API and SDK (V4): stealth cloud browsers for Playwright or Puppeteer over CDP, and hosted agents that do a task. Use for browser-use-sdk (Python or TypeScript), the Cloud REST API,  |
 | `open-source` | [skills/open-source/SKILL.md](skills/open-source/SKILL.md) | Reference for writing Python code against the browser-use 1.0 open-source library (Agent, Browser, Tools, models, sensitive data, results). Use it whenever the user writes code that imports from browser_use, asks about A |
 | `qa` | [skills/qa/SKILL.md](skills/qa/SKILL.md) | QA-test a website or web app and return a 1-5 quality score (5 = flawless, 1 = broken) with evidence. Use when the user wants to test, QA, evaluate, score, or "check how good" a site, page, flow, or app — including a loc |
 | `remote-browser` | [skills/remote-browser/SKILL.md](skills/remote-browser/SKILL.md) | Controls an isolated Browser Use Cloud browser from a sandboxed machine with the current Browser Use CLI. |
