@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:57:21.225Z",
+  "updatedAt": "2027-01-01T17:04:32.034Z",
   "engines": {
     "agent-browser": {
       "type": "git",
@@ -68,8 +68,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
-      "commitDate": "2026-12-31T03:51:19-05:00",
+      "sha": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
+      "commitDate": "2027-01-01T09:37:42-05:00",
       "fileCount": 5
     },
     "n8n-as-code": {
@@ -108,7 +108,7 @@
       "repo": "https://github.com/activepieces/activepieces.git",
       "branch": "main",
       "role": "Open-source Zapier/Make automation alternative",
-      "sha": "d5a483092dd1402ba0061dbeea5e8d753b325a86"
+      "sha": "8fc319b517e57ca716d3a937f434454d2c5b00cc"
     },
     "browser-use": {
       "repo": "https://github.com/browser-use/browser-use.git",
@@ -120,7 +120,7 @@
       "repo": "https://github.com/jlowin/fastmcp.git",
       "branch": "main",
       "role": "Fast Pythonic MCP server framework",
-      "sha": "99071e08c779f5a2c67b252cbe3d47361ed0dcb3"
+      "sha": "66129630c4cb0bae2dd09c7bf5d8280d8d52a349"
     },
     "langgraph": {
       "repo": "https://github.com/langchain-ai/langgraph.git",
@@ -138,7 +138,7 @@
       "repo": "https://github.com/n8n-io/n8n.git",
       "branch": "master",
       "role": "Visual & code-driven workflow automation engine",
-      "sha": "d6c603ddc25d3bcb34419432f4e49626a1413dec"
+      "sha": "75c7ff17e2c8f6cd217502f81345d70eb99cbf23"
     },
     "peekaboo": {
       "repo": "https://github.com/steipete/Peekaboo.git",
@@ -150,7 +150,7 @@
       "repo": "https://github.com/microsoft/playwright.git",
       "branch": "main",
       "role": "Cross-browser E2E testing & automation",
-      "sha": "b9dd2262a6182174ae56cfea5b7fd6c008f79da6"
+      "sha": "bb3b3f9ced0807874ef32b6f71fcdd2e81e8e10f"
     },
     "temporal": {
       "repo": "https://github.com/temporalio/temporal.git",
@@ -162,7 +162,7 @@
       "repo": "https://github.com/vercel/ai.git",
       "branch": "main",
       "role": "AI SDK for tool-calling agents & streaming UI",
-      "sha": "f86e2d714fbe346f845cd413a4f2bb346ee8bdbc"
+      "sha": "a616b90fccd42b421ddc0c9cc6a33dca9e320912"
     }
   }
 }
